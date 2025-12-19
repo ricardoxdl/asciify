@@ -1,0 +1,10 @@
+[package]
+name = "asciify"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = { version = "0.25.6", features = ["gif", "jpeg", "png"] }
+colored = "3.0.0"
+reqwest = { version = "0.12", features = ["blocking"] }
+terminal_size = "*"
